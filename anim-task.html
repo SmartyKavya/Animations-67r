@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: radial-gradient(circle at center, #000010, #000);
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+    h1 {
+      margin-top: 30px;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+    .img {
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+      animation: moveSun 6s ease-in-out infinite alternate;
+    }
+    @keyframes moveSun {
+      from { transform: translateY(0px); }
+      to { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+    <div class="img">
+      <img src="https://codingislove.com/wp-content/uploads/2021/01/behind-the-sun.gif" 
+           alt="Sun Animation">
+    <h1>Behind the Sun</h1>
+    </div>
+  </div>
+</body>
+</html>
